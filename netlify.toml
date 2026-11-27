@@ -39,6 +39,11 @@ autoLaunch = false
   status = 301
 
 [[redirects]]
+  from = "/research-week/2024/%20assume-calibration-pose-this-breath-isnt-mine/"
+  to = "/research-week/2024/assume-calibration-pose-this-breath-isnt-mine/"
+  status = 301
+
+[[redirects]]
   from = "/api/*"
   to = "/.netlify/functions/:splat"
   status = 200
